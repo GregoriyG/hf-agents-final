@@ -1,0 +1,6 @@
+anthropic>=2.14
+requests
+pandas
+openpyxl
+xlrd
+mlx-whisper
